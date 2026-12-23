@@ -64,12 +64,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/oursummit.git
+git clone https://github.com/broadcast-appliance/conferencias.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../oursummit/BASE)"
+git checkout "$(cat ../conferencias/BASE)"
 make deps
-make app VERSION_ARCHIVO=../oursummit/version.json BUILD_DIR=build/oursummit
+make app VERSION_ARCHIVO=../conferencias/version.json BUILD_DIR=build/conferencias
 ```
 
 Estos comandos son para Mac. La
