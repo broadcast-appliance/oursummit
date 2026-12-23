@@ -1,42 +1,90 @@
-# Broadcast Appliance Conferencias
+**English** · [Español](README.es.md)
 
-La ventana de una charla, un panel, un webinar o un lanzamiento con público.
+<h1 align="center">Broadcast Appliance Conferencias</h1>
 
-![Al abrir: elegís una plantilla o seguís con lo guardado.](capturas/inicio.png)
+<p align="center">
+  <strong>Your speakers, their slides and the audience's questions, in order.</strong><br>
+  Run a talk, a panel or a webinar from one window, with speakers on stage or anywhere else.
+</p>
 
-*Al abrir: elegís una plantilla o seguís con lo guardado.*
+<p align="center">
+  <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-orange">
+  <img alt="Windows and macOS" src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS-1d56c9">
+  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-2ea44f"></a>
+</p>
 
-![Trabajando: lo que se ve y lo propio del oficio, en una pantalla.](capturas/trabajo.png)
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+</p>
 
-*Trabajando: lo que se ve y lo propio del oficio, en una pantalla.*
+When an event has remote speakers, slides and an audience that asks, someone ends up juggling five windows.
+Conferencias puts them in one, and the rundown tells you what comes next.
 
-![Los temas: se cambian con un toque.](capturas/temas.png)
+## What you can do
 
-*Los temas: se cambian con un toque.*
+- **Bring in speakers from anywhere.** They open a link in their browser and join with camera and microphone.
+  You check how they look and sound before they go on.
+- **Move through slides and scenes with one click.** The speaker, the presentation, the remote guest or the
+  questions. Each scene is a thumbnail, so you know what you are about to show.
+- **Take questions from the audience.** People send them and vote. You choose which one goes on screen.
+- **Give the event its own page.** The programme, the link and, afterwards, the handouts.
+- **Record it and stream it live.** The recording is saved on your computer, and you can stream to YouTube.
+- **Ask for what you need in plain words.** "Prepare a panel with three guests and 15 minutes of questions",
+  "Tell the speaker they have 5 minutes left". The built-in assistant does it.
 
-Es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance): el mismo motor,
-con una ventana hecha para ese trabajo y solo lo que hace falta. Trae las plantillas de:
+## Start from an event, not from a blank screen
 
-- Conferencia o charla con público
-- Panel o mesa redonda
-- Webinar o capacitación
-- Presentación o lanzamiento
-
-Temas para elegir con un toque: Escenario, Auditorio, Neón y Papel.
-
-Trae un asistente al que se le pide en palabras. La primera vez se elige con qué anda: Claude o
-Antigravity con la cuenta de cada persona o, en «Avanzado», OpenCode o una clave de API.
-
-## Este repositorio
-
-No tiene el código del programa: dice cómo se arma esta versión. Lo genera `tools/derivados.py` del
-repositorio base a partir de `versiones/conferencias/`, así que **los cambios se hacen allá**: lo que se
-edite acá se pisa.
-
-| Archivo | Qué es |
+| Template | When to use it |
 |---|---|
-| `version.json` | el nombre, la ventana, qué módulos no trae y qué plantillas ofrece |
-| `BASE` | con qué versión de la base se compila; se actualiza sola cuando sale una nueva y pasa las pruebas |
-| `.github/workflows/compilar.yml` | compila y prueba para Windows y Linux; publicar es a mano |
+| **Talk with an audience** | Speakers, slides and questions |
+| **Panel** | A moderator, guests and turns to speak |
+| **Webinar** | Online, with registration |
+| **Launch** | Video, announcement and press |
 
-Software libre, GPL-3.0, como la base.
+Six steps take you from the presentations to the recording: prepare, promote, speakers, live, questions, finish.
+
+Four themes change the whole look with one click: Stage, Auditorium, Neon and Paper.
+
+<p align="center">
+  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+</p>
+
+## Try it
+
+> [!NOTE]
+> There is no installer to download yet. The first one will appear under **Releases** in this repository.
+> Until then, you can build it from source.
+
+You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and macOS 13.3 or later.
+With both repositories side by side:
+
+```bash
+git clone https://github.com/broadcast-appliance/conferencias.git
+git clone https://github.com/blairq/broadcast-appliance.git
+cd broadcast-appliance
+git checkout "$(cat ../conferencias/BASE)"
+make deps
+make app VERSION_ARCHIVO=../conferencias/version.json BUILD_DIR=build/conferencias
+```
+
+These commands are for a Mac. The
+[build guide](https://github.com/blairq/broadcast-appliance/blob/master/docs/en/building.md) lists the tools you
+need first and the steps for Windows.
+
+## Good to know
+
+- **The interface comes in English and Spanish.** You can write to the assistant in your own language.
+- **The assistant uses an account of yours:** Claude or Google Antigravity, or, under "Advanced", OpenCode or
+  an API key. Everything else works without it.
+- **This is a beta.** Rehearse with your own equipment and connection before anything important.
+
+## How it is made
+
+Conferencias is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+production studio. It runs on the same engine and shows only what this job needs. This repository holds the
+settings of the edition; the program's code, and the place to report problems or contribute, is the main
+repository. The files here are generated from it, so changes belong there.
+
+## License
+
+Free software under the [GPL-3.0](LICENSE).
