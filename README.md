@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
+  <img alt="The start screen: templates, saved work and the assistant" src="docs/screenshots/en/start.jpg" width="860">
 </p>
 
 When an event has remote speakers, slides and an audience that asks, someone ends up juggling five windows.
@@ -32,11 +32,11 @@ OurSummit puts them in one, and the rundown tells you what comes next.
 - **Ask for what you need in plain words.** "Prepare a panel with three guests and 15 minutes of questions",
   "Tell the speaker they have 5 minutes left". The built-in assistant does it.
 
-## Start from an event, not from a blank screen
-
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
 </p>
+
+## Start from an event, not from a blank screen
 
 | Template | When to use it |
 |---|---|
@@ -50,7 +50,7 @@ Six steps take you from the presentations to the recording: prepare, promote, sp
 Four themes change the whole look with one click: Stage, Auditorium, Neon and Paper.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
+  <img alt="The same start screen in another theme" src="docs/screenshots/en/themes.jpg" width="860">
 </p>
 
 ## Try it
