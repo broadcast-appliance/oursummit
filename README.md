@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-<h1 align="center">Broadcast Appliance Conferencias</h1>
+<h1 align="center">OurSummit</h1>
 
 <p align="center">
   <strong>Your speakers, their slides and the audience's questions, in order.</strong><br>
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
 </p>
 
 When an event has remote speakers, slides and an audience that asks, someone ends up juggling five windows.
-Conferencias puts them in one, and the rundown tells you what comes next.
+OurSummit puts them in one, and the rundown tells you what comes next.
 
 ## What you can do
 
@@ -34,6 +34,10 @@ Conferencias puts them in one, and the rundown tells you what comes next.
 
 ## Start from an event, not from a blank screen
 
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+</p>
+
 | Template | When to use it |
 |---|---|
 | **Talk with an audience** | Speakers, slides and questions |
@@ -46,7 +50,7 @@ Six steps take you from the presentations to the recording: prepare, promote, sp
 Four themes change the whole look with one click: Stage, Auditorium, Neon and Paper.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
 </p>
 
 ## Try it
@@ -59,12 +63,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/conferencias.git
+git clone https://github.com/broadcast-appliance/oursummit.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../conferencias/BASE)"
+git checkout "$(cat ../oursummit/BASE)"
 make deps
-make app VERSION_ARCHIVO=../conferencias/version.json BUILD_DIR=build/conferencias
+make app VERSION_ARCHIVO=../oursummit/version.json BUILD_DIR=build/oursummit
 ```
 
 These commands are for a Mac. The
@@ -80,7 +84,7 @@ need first and the steps for Windows.
 
 ## How it is made
 
-Conferencias is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+OurSummit is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
 production studio. It runs on the same engine and shows only what this job needs. This repository holds the
 settings of the edition; the program's code, and the place to report problems or contribute, is the main
 repository. The files here are generated from it, so changes belong there.

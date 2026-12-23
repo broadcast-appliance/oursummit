@@ -1,6 +1,6 @@
 [English](README.md) · **Español**
 
-<h1 align="center">Broadcast Appliance Conferencias</h1>
+<h1 align="center">OurSummit</h1>
 
 <p align="center">
   <strong>Tus oradores, sus láminas y las preguntas del público, en orden.</strong><br>
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.png" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
 </p>
 
 Cuando un evento tiene oradores a distancia, láminas y un público que pregunta, alguien termina haciendo malabares
-con cinco ventanas. Conferencias las junta en una, y el guion te dice qué sigue.
+con cinco ventanas. OurSummit las junta en una, y el guion te dice qué sigue.
 
 ## Qué podés hacer
 
@@ -34,6 +34,10 @@ con cinco ventanas. Conferencias las junta en una, y el guion te dice qué sigue
 
 ## Arrancá con un evento armado, no con una pantalla vacía
 
+<p align="center">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+</p>
+
 | Plantilla | Para cuándo |
 |---|---|
 | **Charla con público** | Oradores, láminas y preguntas |
@@ -47,7 +51,7 @@ y terminar.
 Cuatro temas cambian todo el aspecto con un clic: Escenario, Auditorio, Neón y Papel.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.png" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
 </p>
 
 ## Probalo
@@ -60,12 +64,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/conferencias.git
+git clone https://github.com/broadcast-appliance/oursummit.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../conferencias/BASE)"
+git checkout "$(cat ../oursummit/BASE)"
 make deps
-make app VERSION_ARCHIVO=../conferencias/version.json BUILD_DIR=build/conferencias
+make app VERSION_ARCHIVO=../oursummit/version.json BUILD_DIR=build/oursummit
 ```
 
 Estos comandos son para Mac. La
@@ -81,7 +85,7 @@ herramientas hacen falta antes y los pasos para Windows.
 
 ## Cómo está hecho
 
-Conferencias es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
+OurSummit es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
 libre de producción en vivo. Usa el mismo motor y muestra solo lo que hace falta para este trabajo. Este
 repositorio guarda los ajustes de la versión; el código del programa, y el lugar para avisar de problemas o
 colaborar, es el repositorio principal. Los archivos de acá se generan desde ahí, así que los cambios van allá.
