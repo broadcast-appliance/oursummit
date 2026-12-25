@@ -1,4 +1,5 @@
 {
+ "guests": {"count": 3},
  "scenes": [
   {
    "name": "Espera",
@@ -201,11 +202,11 @@
      ],
      "settings": {
       "audio": false,
-      "channel": "remoto",
+      "channel": "guest",
       "estudio": false,
       "filtros": "{\"alfa\":false,\"video\":[{\"elemento\":\"baptz\",\"id\":\"ptz\"}]}",
       "normalizar": false,
-      "pipeline": "bavideoanillo canal=BA.Remoto.1",
+      "pipeline": "bavideoanillo canal=BA.Guest.1",
       "pipeline_audio": "",
       "slot": 1,
       "video_invitado": true
@@ -322,11 +323,11 @@
      ],
      "settings": {
       "audio": false,
-      "channel": "remoto_contenido",
+      "channel": "share",
       "estudio": false,
       "filtros": "{\"alfa\":false,\"video\":[{\"elemento\":\"baptz\",\"id\":\"ptz\"}]}",
       "normalizar": false,
-      "pipeline": "bavideoanillo canal=BA.RemotoContenido.1",
+      "pipeline": "bavideoanillo canal=BA.GuestShare.1",
       "pipeline_audio": "",
       "slot": 1,
       "video_invitado": true
@@ -942,9 +943,9 @@
      "name": "Pregunte",
      "rect": [
       0.06,
-      0.4,
+      0.325,
       0.5,
-      0.1
+      0.25
      ],
      "settings": {
       "text": "Escaneá y hacé tu pregunta",
